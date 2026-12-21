@@ -1,11 +1,10 @@
-<!-- Animated Wave Header Banner -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:0F172A&height=180&section=header&text=Suzaul%20Haque%20Rabby&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Front-End%20%26%20MERN%20Developer%20%E2%80%A2%20UI%2FUX%20%26%20Graphic%20Designer&descAlignY=58&descSize=16&descColor=E0F2FE" alt="Header Banner" />
-</p>
+<!-- Highlighted Name Header -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=5000&color=38BDF8&center=true&vCenter=true&width=700&height=65&lines=SUZAUL+HAQUE+RABBY" alt="Suzaul Haque Rabby" />
+</h1>
 
-<!-- Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Fast%2C+Responsive+%26+Modern+Web+Apps;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+CSS+%E2%80%A2+Supabase;Wix+Studio+%26+WordPress+Specialist;Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E2E8F0&center=true&vCenter=true&width=650&lines=Front-End+%26+MERN+Stack+Developer;UI%2FUX+%26+Graphic+Designer+(14%2B+Years);Wix+Studio+%E2%80%A2+WordPress+%E2%80%A2+Shopify+Specialist;Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing Subtitle" />
 </p>
 
 <!-- Sleek Action Buttons -->
@@ -35,7 +34,7 @@
     </td>
     <td width="50%" valign="top">
       <p>🚀 <b>What I Do</b></p>
-      <p>From custom <b>React / Next.js / MERN</b> apps and <b>Supabase</b> dashboards to rapid client deployments on <b>Wix Studio</b> and <b>WordPress</b>.</p>
+      <p>From custom <b>React / Next.js / MERN</b> apps and <b>Supabase</b> dashboards to rapid e-commerce & corporate sites on <b>Wix Studio, WordPress & Shopify</b>.</p>
     </td>
   </tr>
 </table>
@@ -52,10 +51,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Wix_Studio-0C6EFC?style=flat-square&logo=wix&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wix_Studio-0C6EFC?style=for-the-badge&logo=wix&logoColor=white" alt="Wix Studio" />
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Pages" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Technical_SEO-4285F4?style=flat-square&logo=google&logoColor=white" alt="SEO" />
+  <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=google-analytics&logoColor=white" alt="Google Analytics" />
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=flat-square&logo=adobexd&logoColor=white" alt="UI/UX" />
+  <img src="https://img.shields.io/badge/Responsive_Design-38BDF8?style=flat-square&logo=css3&logoColor=white" alt="Responsive Design" />
 </p>
 
 <br/>
@@ -108,7 +115,9 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sh-rabby&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>
 
-<!-- Animated Footer Wave -->
+---
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:0F172A&height=100&section=footer&text=Let's%20Build%20Something%20Great%20Together&fontSize=18&fontColor=E0F2FE&fontAlignY=70" alt="Footer Banner" />
+  <b>💡 Let's Build Something Great Together</b><br/>
+  <sub>Open for collaborations, freelance web design & development projects.</sub>
 </p>

@@ -1,91 +1,103 @@
-<!-- Header Banner with Typing Animation -->
+<!-- Animated Wave Header Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Suzaul+Haque+Rabby;Front-End+%26+MERN+Stack+Developer;UI%2FUX+%26+Graphic+Designer;Wix+Studio+%26+WordPress+Specialist" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:0F172A&height=180&section=header&text=Suzaul%20Haque%20Rabby&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Front-End%20%26%20MERN%20Developer%20%E2%80%A2%20UI%2FUX%20%26%20Graphic%20Designer&descAlignY=58&descSize=16&descColor=E0F2FE" alt="Header Banner" />
 </p>
 
+<!-- Typing Subtitle -->
 <p align="center">
-  <b>Crafting modern, responsive, and high-converting web experiences from Dhaka, Bangladesh 🇧🇩</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Fast%2C+Responsive+%26+Modern+Web+Apps;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+CSS+%E2%80%A2+Supabase;Wix+Studio+%26+WordPress+Specialist;Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
 </p>
 
-<!-- Social & Contact Badges -->
+<!-- Sleek Action Buttons -->
 <p align="center">
   <a href="https://suzualhaque.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-suzualhaque.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="mailto:rabby193@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rabby193@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL_ME-0F172A?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email" />
   </a>
   <a href="https://www.facebook.com/suzaulhaquerabby" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/FACEBOOK-0F172A?style=for-the-badge&logo=facebook&logoColor=3B82F6" alt="Facebook" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=sh-rabby&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sh-rabby&label=VIEWS&color=0284C7&style=for-the-badge" alt="Profile Views" />
 </p>
 
----
+<br/>
 
-### 👨‍💻 About Me
+<!-- About Me Section -->
+<h2 align="center">⚡ About Me</h2>
 
-- 🔭 **Role:** Front-End Developer, UI/UX Designer & Web Solutions Specialist
-- 💼 **Experience:** 14+ years in Graphic & Web Design, building clean & scalable digital products
-- 🚀 **Focus:** Full-stack web apps with **Next.js, React, Node.js, MongoDB & Supabase**, plus rapid custom sites using **Wix Studio & WordPress**
-- 🎯 **Approach:** Reusable component-driven architecture, crisp responsive UI, fast deployment, and conversion-focused layouts
-- 📫 **Get in Touch:** `rabby193@gmail.com`
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p>🎯 <b>Who I Am</b></p>
+      <p>Front-End Developer & Designer with <b>14+ years</b> of creative background in graphic & web design, crafting scalable digital products and high-converting business sites.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p>🚀 <b>What I Do</b></p>
+      <p>From custom <b>React / Next.js / MERN</b> apps and <b>Supabase</b> dashboards to rapid client deployments on <b>Wix Studio</b> and <b>WordPress</b>.</p>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-### 🛠️ Tech Stack & Toolkit
+<!-- Modern Skill Icons Grid -->
+<h2 align="center">🛠️ Tech Stack & Toolkit</h2>
 
-**Frontend & Frameworks**
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,nodejs,express,mongodb,supabase,wordpress,figma,ps,ai,git,vscode,vercel,netlify&perline=9&theme=dark" alt="Tech Stack Icons" />
+  </a>
 </p>
 
-**Backend & Databases**
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Wix_Studio-0C6EFC?style=flat-square&logo=wix&logoColor=white" />
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
 </p>
 
-**CMS, No-Code & Platforms**
-<p align="left">
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wix_Studio-0C6EFC?style=for-the-badge&logo=wix&logoColor=white" />
-</p>
+<br/>
 
-**Design, Tools & Deployment**
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-</p>
+<!-- Featured Projects 2x2 Card Grid -->
+<h2 align="center">🚀 Featured Live Projects</h2>
 
----
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>Data-driven portfolio featuring dark/light toggle, SEO meta tags & smooth UI polish.</p>
+      <p><code>React</code> <code>Tailwind CSS</code> <code>Vercel</code></p>
+      <a href="https://suzualhaque.vercel.app/" target="_blank"><b>🔗 Live Preview →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚖️ Tanvir Legal</h3>
+      <p>Reusable legal practice portfolio & consultation website with chamber booking.</p>
+      <p><code>React</code> <code>Tailwind CSS</code> <code>Vercel</code></p>
+      <a href="https://tanvirlegal.vercel.app/" target="_blank"><b>🔗 Live Preview →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👕 TeeCraft</h3>
+      <p>Responsive apparel e-commerce storefront with category filters & direct checkout.</p>
+      <p><code>React</code> <code>Tailwind CSS</code> <code>Vercel</code></p>
+      <a href="https://teecraft.vercel.app/" target="_blank"><b>🔗 Live Preview →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 Encom Valley Ltd.</h3>
+      <p>Corporate business & IT/AI training platform with custom CSS animations.</p>
+      <p><code>WordPress</code> <code>Finbiz</code> <code>WPForms</code></p>
+      <a href="https://encomvalleyltd.com/" target="_blank"><b>🔗 Live Preview →</b></a>
+    </td>
+  </tr>
+</table>
 
-### 🚀 Featured Live Projects
+<br/>
 
-| Project | Description | Tech Stack | Live Link |
-| :--- | :--- | :--- | :--- |
-| **Personal Portfolio** | Data-driven portfolio with dark/light toggle, SEO meta tags & smooth animations | React, Tailwind CSS, Vercel | [View Live](https://suzualhaque.vercel.app/) |
-| **Tanvir Legal** | Modern legal practice portfolio & consultation website | React, Tailwind CSS, Vercel | [View Live](https://tanvirlegal.vercel.app/) |
-| **TeeCraft** | Sleek apparel e-commerce storefront with responsive product showcase | React, Tailwind CSS, Vercel | [View Live](https://teecraft.vercel.app/) |
-| **Encom Valley Ltd.** | Corporate business & IT/AI training platform with custom CSS animations | WordPress, Finbiz, WPForms | [View Live](https://encomvalleyltd.com/) |
-
----
-
-### 📊 GitHub Analytics
+<!-- Clean GitHub Analytics -->
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sh-rabby&show_icons=true&hide_rank=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="165" />
@@ -96,8 +108,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sh-rabby&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>
 
----
-
+<!-- Animated Footer Wave -->
 <p align="center">
-  <sub>⭐️ Feel free to explore my repositories and reach out for collaborations or freelance projects!</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:0F172A&height=100&section=footer&text=Let's%20Build%20Something%20Great%20Together&fontSize=18&fontColor=E0F2FE&fontAlignY=70" alt="Footer Banner" />
 </p>
